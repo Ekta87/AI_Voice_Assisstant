@@ -2,7 +2,7 @@
 
 Welcome to the complete technical documentation for the AI Voice Agent Suite. This document provides an in-depth look into the project's architecture, features, technology stack, and the intricate workings of both the frontend and backend. It is designed for developers, contributors, and anyone curious about how a modern conversational AI is built from the ground up.
 
-![AI Voice Agent UI](https://i.postimg.cc/5yZX9f7X/Screenshot-2025-08-14-190445.png)
+![AI Voice Agent UI](https://i.postimg.cc/pd49FS2c/Screenshot-2025-08-14-192952.png)
 *Note: Please replace the link above with a link to your own screenshot of the project.*
 
 ---
